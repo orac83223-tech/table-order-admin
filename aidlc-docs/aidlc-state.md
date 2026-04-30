@@ -4,7 +4,7 @@
 - **Project Name**: 테이블오더 서비스
 - **Project Type**: Greenfield
 - **Start Date**: 2026-04-30T00:00:00Z
-- **Current Stage**: CONSTRUCTION - Functional Design (Unit 1: Backend)
+- **Current Stage**: CONSTRUCTION - Build and Test (Unit 3: Admin FE)
 
 ## Workspace State
 - **Existing Code**: No
