@@ -7,8 +7,12 @@ async function enableMocking() {
   if (import.meta.env.VITE_USE_MOCK !== 'true') {
     return;
   }
-  const { worker } = await import('./mocks/browser');
-  return worker.start({ onUnhandledRequest: 'bypass' });
+  try {
+    const { worker } = await import('./mocks/browser');
+    await worker.start({ onUnhandledRequest: 'bypass' });
+  } catch (error) {
+    console.warn('MSW initialization failed:', error);
+  }
 }
 
 enableMocking().then(() => {
